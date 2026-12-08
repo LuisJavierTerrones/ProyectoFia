@@ -1,0 +1,32 @@
+
+--- Caso típico (real: class_0) ---
+Predicción: class_0  (confianza 100.0%)
+Probabilidades: {'class_0': 1.0, 'class_1': 0.0, 'class_2': 0.0}
+
+--- Caso típico (real: class_1) ---
+Predicción: class_1  (confianza 86.0%)
+Probabilidades: {'class_0': 0.0, 'class_1': 0.86, 'class_2': 0.14}
+
+--- Caso típico (real: class_2) ---
+Predicción: class_2  (confianza 70.3%)
+Probabilidades: {'class_0': 0.04, 'class_1': 0.257, 'class_2': 0.703}
+
+--- Caso límite (entre class_0 y class_1) ---
+Predicción: class_0  (confianza 72.7%)
+Probabilidades: {'class_0': 0.727, 'class_1': 0.25, 'class_2': 0.023}
+
+--- Caso fuera de rango (x3 la media) ---
+ENTRADA RECHAZADA (no se predice):
+  - alcohol=39.00185393258427 fuera de rango plausible [11.03, 14.83]
+  - malic_acid=7.009044943820225 fuera de rango plausible [0.74, 5.80]
+  - ash=7.099550561797754 fuera de rango plausible [1.36, 3.22]
+  - alcalinity_of_ash=58.48483146067416 fuera de rango plausible [10.60, 30.00]
+  - magnesium=299.2247191011236 fuera de rango plausible [70.00, 162.00]
+  - total_phenols=6.885337078651686 fuera de rango plausible [0.98, 3.88]
+  - flavanoids=6.087808988764046 fuera de rango plausible [0.34, 3.74]
+  - nonflavanoid_phenols=1.085561797752809 fuera de rango plausible [0.13, 0.63]
+  - proanthocyanins=4.772696629213483 fuera de rango plausible [0.42, 3.58]
+  - color_intensity=15.174269646067415 fuera de rango plausible [1.28, 13.00]
+  - hue=2.8723483146067412 fuera de rango plausible [0.48, 1.71]
+  - od280/od315_of_diluted_wines=7.835056179775281 fuera de rango plausible [1.27, 3.92]
+  - proline=2240.679775280899 fuera de rango plausible [278.00, 1515.00]

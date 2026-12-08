@@ -1,0 +1,32 @@
+Muestras: 178 | Variables: 13 | Clases: [np.str_('class_0'), np.str_('class_1'), np.str_('class_2')]
+Valores nulos: 0
+Mejores hiperparámetros RF: {'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 300}
+Linea_base (clase mayoritaria)   acc=0.389 F1=0.187
+Regresion logistica              acc=0.982 F1=0.983
+Random Forest                    acc=1.000 F1=1.000
+
+               precision    recall  f1-score   support
+
+     class_0       1.00      1.00      1.00        18
+     class_1       1.00      1.00      1.00        21
+     class_2       1.00      1.00      1.00        15
+
+    accuracy                           1.00        54
+   macro avg       1.00      1.00      1.00        54
+weighted avg       1.00      1.00      1.00        54
+
+Top 5 variables:
+ color_intensity    0.159
+flavanoids         0.154
+proline            0.152
+alcohol            0.143
+hue                0.096
+dtype: float64
+
+                                            caso prediccion  confianza  p_class_0  p_class_1  p_class_2
+                Caso 1 - muestra tipica clase_0    class_0      0.973      0.973      0.017      0.010
+                Caso 2 - muestra tipica clase_2    class_2      0.957      0.010      0.033      0.957
+Caso 3 - limite (medio entre clase_0 y clase_1)    class_0      0.727      0.727      0.250      0.023
+             Caso 4 - fuera de rango (x3 media)    class_0      0.780      0.780      0.170      0.050
+
+Modelo guardado en modelo.joblib
