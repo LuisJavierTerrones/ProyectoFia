@@ -1,0 +1,5 @@
+caso,prediccion,confianza,p_class_0,p_class_1,p_class_2
+Caso 1 - muestra tipica clase_0,class_0,0.973,0.973,0.017,0.01
+Caso 2 - muestra tipica clase_2,class_2,0.957,0.01,0.033,0.957
+Caso 3 - limite (medio entre clase_0 y clase_1),class_0,0.727,0.727,0.25,0.023
+Caso 4 - fuera de rango (x3 media),class_0,0.78,0.78,0.17,0.05

@@ -1,0 +1,25 @@
+{
+  "semilla": 42,
+  "n_train": 124,
+  "n_test": 54,
+  "mejores_params_rf": {
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "n_estimators": 300
+  },
+  "cv_f1_macro_train": 0.9756,
+  "resultados_test": {
+    "Linea_base (clase mayoritaria)": {
+      "accuracy": 0.3889,
+      "f1_macro": 0.1867
+    },
+    "Regresion logistica": {
+      "accuracy": 0.9815,
+      "f1_macro": 0.9829
+    },
+    "Random Forest": {
+      "accuracy": 1.0,
+      "f1_macro": 1.0
+    }
+  }
+}
