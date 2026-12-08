@@ -1,0 +1,15 @@
+﻿variable,descripcion,tipo,rol,minimo,maximo,media,nulos
+alcohol,Contenido de alcohol del vino,numérica continua,predictora,11.03,14.83,13.0,0
+malic_acid,Ácido málico,numérica continua,predictora,0.74,5.8,2.34,0
+ash,Cenizas (residuo mineral),numérica continua,predictora,1.36,3.23,2.37,0
+alcalinity_of_ash,Alcalinidad de las cenizas,numérica continua,predictora,10.6,30.0,19.49,0
+magnesium,Magnesio,numérica (valores enteros),predictora,70.0,162.0,99.74,0
+total_phenols,Fenoles totales,numérica continua,predictora,0.98,3.88,2.3,0
+flavanoids,Flavonoides,numérica continua,predictora,0.34,5.08,2.03,0
+nonflavanoid_phenols,Fenoles no flavonoides,numérica continua,predictora,0.13,0.66,0.36,0
+proanthocyanins,Proantocianinas,numérica continua,predictora,0.41,3.58,1.59,0
+color_intensity,Intensidad del color,numérica continua,predictora,1.28,13.0,5.06,0
+hue,Matiz (tono) del color,numérica continua,predictora,0.48,1.71,0.96,0
+od280/od315_of_diluted_wines,Relación de densidad óptica OD280/OD315 en vinos diluidos,numérica continua,predictora,1.27,4.0,2.61,0
+proline,Prolina (aminoácido),numérica (valores enteros),predictora,278.0,1680.0,746.89,0
+target,"Cultivar de uva de origen (class_0=59, class_1=71, class_2=48 muestras)","categórica (0,1,2)",objetivo,0.0,2.0,,0
